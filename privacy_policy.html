@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>어디더라 - 개인정보 처리방침</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', sans-serif;
+            line-height: 1.8;
+            color: #191F28;
+            background: #F2F4F6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        h1 {
+            font-size: 24px;
+            margin-bottom: 8px;
+            color: #191F28;
+        }
+        .date {
+            font-size: 14px;
+            color: #8B95A1;
+            margin-bottom: 32px;
+        }
+        h2 {
+            font-size: 18px;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            color: #3182F6;
+        }
+        p, li {
+            font-size: 15px;
+            color: #4E5968;
+            margin-bottom: 8px;
+        }
+        ul {
+            padding-left: 20px;
+            margin-bottom: 16px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0 16px 0;
+        }
+        th, td {
+            border: 1px solid #E5E8EB;
+            padding: 10px 12px;
+            text-align: left;
+            font-size: 14px;
+        }
+        th {
+            background: #F2F4F6;
+            font-weight: 600;
+            color: #191F28;
+        }
+        td { color: #4E5968; }
+        .highlight {
+            background: #EBF4FF;
+            border-radius: 8px;
+            padding: 16px;
+            margin: 12px 0;
+        }
+        .highlight p { color: #3182F6; margin-bottom: 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>어디더라 개인정보 처리방침</h1>
+        <p class="date">시행일: 2026년 2월 7일 | 최종 수정일: 2026년 2월 7일</p>
+
+        <div class="highlight">
+            <p><strong>어디더라</strong>는 사용자의 개인정보를 소중히 여기며, 모든 데이터는 사용자의 기기에만 저장됩니다. 외부 서버로 전송하거나 제3자와 공유하지 않습니다.</p>
+        </div>
+
+        <h2>1. 수집하는 개인정보 항목 및 목적</h2>
+        <table>
+            <tr>
+                <th>수집 항목</th>
+                <th>수집 목적</th>
+                <th>저장 위치</th>
+            </tr>
+            <tr>
+                <td>위치 정보 (GPS)</td>
+                <td>주차 위치 저장 및 지도 표시</td>
+                <td>기기 내부 저장소</td>
+            </tr>
+            <tr>
+                <td>카메라 촬영 데이터</td>
+                <td>주차 위치 사진/동영상 기록</td>
+                <td>기기 내부 저장소</td>
+            </tr>
+            <tr>
+                <td>마이크 (음성인식)</td>
+                <td>음성으로 주차 메모 입력</td>
+                <td>텍스트 변환 후 기기 내부 저장 (음성 파일 미저장)</td>
+            </tr>
+            <tr>
+                <td>블루투스 기기 정보</td>
+                <td>차량 블루투스 연결 해제 시 자동 주차 기록</td>
+                <td>기기 내부 저장소</td>
+            </tr>
+        </table>
+
+        <h2>2. 개인정보의 보유 및 이용 기간</h2>
+        <ul>
+            <li>모든 데이터는 사용자가 직접 삭제하거나 앱을 제거할 때까지 기기 내부에 보관됩니다.</li>
+            <li>앱 삭제 시 모든 데이터가 자동으로 삭제됩니다.</li>
+            <li>사용자는 앱 내 설정에서 언제든지 저장된 주차 정보를 삭제할 수 있습니다.</li>
+        </ul>
+
+        <h2>3. 개인정보의 제3자 제공</h2>
+        <p><strong>어디더라</strong>는 사용자의 개인정보를 외부 서버로 전송하거나 제3자에게 제공하지 않습니다.</p>
+        <p>단, 아래의 경우 사용자의 기기에서 외부 서비스로 위치 좌표가 전달될 수 있습니다:</p>
+        <ul>
+            <li><strong>지도 표시:</strong> Google Maps, OpenStreetMap을 통해 주차 위치를 지도에 표시할 때 위치 좌표가 해당 서비스에 전달됩니다.</li>
+            <li><strong>길 안내:</strong> 사용자가 직접 카카오맵, 네이버지도, 구글맵을 통한 길 안내를 요청할 때 목적지 좌표가 해당 앱에 전달됩니다.</li>
+            <li><strong>날씨 정보:</strong> Open-Meteo API를 통해 현재 위치의 날씨 정보를 조회할 때 위치 좌표가 전달됩니다. (API 키 불필요, 개인 식별 정보 미전송)</li>
+        </ul>
+
+        <h2>4. 앱 접근 권한 안내</h2>
+        <table>
+            <tr>
+                <th>권한</th>
+                <th>용도</th>
+                <th>필수 여부</th>
+            </tr>
+            <tr>
+                <td>카메라</td>
+                <td>주차 위치 사진/동영상 촬영</td>
+                <td>선택</td>
+            </tr>
+            <tr>
+                <td>위치</td>
+                <td>현재 주차 위치 파악 및 저장</td>
+                <td>선택</td>
+            </tr>
+            <tr>
+                <td>마이크</td>
+                <td>음성 메모 입력 (음성인식)</td>
+                <td>선택</td>
+            </tr>
+            <tr>
+                <td>블루투스</td>
+                <td>차량 블루투스 연결 감지 및 자동 주차 기록</td>
+                <td>선택</td>
+            </tr>
+            <tr>
+                <td>알림</td>
+                <td>주차 타이머 알람 및 주차 정보 알림</td>
+                <td>선택</td>
+            </tr>
+            <tr>
+                <td>저장소</td>
+                <td>촬영한 사진/동영상 저장</td>
+                <td>선택</td>
+            </tr>
+        </table>
+        <p>모든 권한은 선택 사항이며, 해당 기능 사용 시에만 요청됩니다. 권한을 거부해도 해당 기능 외의 앱 사용에는 영향이 없습니다.</p>
+
+        <h2>5. 잠금화면 배경 변경 기능</h2>
+        <p>사용자가 설정에서 활성화한 경우에 한하여, 주차 정보를 잠금화면 배경에 표시하는 기능을 제공합니다.</p>
+        <ul>
+            <li>이 기능은 사용자가 직접 활성화해야 동작합니다.</li>
+            <li>기존 배경화면은 자동으로 백업되며, 주차 정보 삭제 시 원래 배경으로 복원됩니다.</li>
+            <li>설정에서 언제든지 비활성화할 수 있습니다.</li>
+        </ul>
+
+        <h2>6. 블루투스 자동 실행 기능</h2>
+        <p>사용자가 설정에서 활성화한 경우에 한하여, 등록된 차량 블루투스 연결이 해제될 때 앱이 자동으로 실행되어 주차 위치를 기록합니다.</p>
+        <ul>
+            <li>이 기능은 사용자가 직접 블루투스 기기를 등록하고 자동 실행을 활성화해야 동작합니다.</li>
+            <li>설정에서 언제든지 비활성화할 수 있습니다.</li>
+        </ul>
+
+        <h2>7. 아동의 개인정보 보호</h2>
+        <p><strong>어디더라</strong>는 만 14세 미만 아동을 대상으로 하지 않으며, 의도적으로 아동의 개인정보를 수집하지 않습니다.</p>
+
+        <h2>8. 개인정보의 안전성 확보 조치</h2>
+        <ul>
+            <li>모든 데이터는 사용자의 기기 내부 저장소(앱 전용 영역)에만 저장됩니다.</li>
+            <li>다른 앱에서 접근할 수 없는 안전한 저장 영역을 사용합니다.</li>
+            <li>외부 서버로의 개인정보 전송이 없어 네트워크를 통한 유출 위험이 없습니다.</li>
+        </ul>
+
+        <h2>9. 개인정보 처리방침의 변경</h2>
+        <p>본 개인정보 처리방침이 변경되는 경우, 변경 사항을 앱 업데이트 또는 본 페이지를 통해 공지합니다.</p>
+
+        <h2>10. 개인정보 관련 문의</h2>
+        <p>개인정보 처리방침에 대한 문의사항이 있으시면 아래로 연락해 주세요.</p>
+        <ul>
+            <li>앱 이름: 어디더라 (Whery)</li>
+            <li>이메일: lmj10182@naver.com</li>
+        </ul>
+    </div>
+</body>
+</html>
